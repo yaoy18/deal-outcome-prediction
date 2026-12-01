@@ -1,0 +1,7 @@
+# Course data is not redistributable
+*.csv
+mappings.json
+data/
+*.pdf
+.DS_Store
+.ipynb_checkpoints/
