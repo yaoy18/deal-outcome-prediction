@@ -1,6 +1,6 @@
 # Deal Outcome Prediction
 
-Predicting whether a closed B2B sales deal ends as **Closed Won** or **Closed Lost**, using anonymized HubSpot CRM data. This was the final project for **DS 3262** at Vanderbilt University.
+Predicting whether a closed B2B sales deal ends as **Closed Won** or **Closed Lost**, using anonymized HubSpot CRM data from **[SymTrain](https://symtrain.ai)**, a company that sells AI-powered training for customer-service agents. This was the industry-partner final project for **DS 3262** at Vanderbilt University.
 
 **Team:** Yang Yao, Kelly, Sherry
 
@@ -10,7 +10,7 @@ Sales teams want to know which deal and company characteristics lead to a win, s
 
 ## Data
 
-The data was an anonymized HubSpot CRM export provided for the course by an industry partner. It had three tables (deals, companies, tickets) plus a mapping file that links them. **The data is not included in this repo.** It was shared for coursework only.
+The data was an anonymized HubSpot CRM export that SymTrain provided for the course. Company names, sales reps and other identifying or sensitive business fields were masked before it reached students. It had three tables (deals, companies, tickets) plus a mapping file that links them. **The data is not included in this repo.** It was shared for coursework only.
 
 - Deals were joined to companies through the `CompanyToDeals` mapping.
 - We kept closed deals only: **424 deals**, of which 266 (62.7%) were lost and 158 (37.3%) were won.
